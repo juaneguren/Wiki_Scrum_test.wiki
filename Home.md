@@ -8,3 +8,4 @@
 ## Adaptation:
 #### Adaptation in this context is about continuous improvement, the ability to adapt based on the results of the inspection. Everyone in the organization must ask this question regularly: Are we better off than yesterday? For profit-based organizations, the value is represented in terms of profit. The adaptation should eventually relay back to one of the reasons for adapting Agile—for example, faster time to market, increased return on investment through value- based delivery, reduced total cost of ownership through enhanced software quality, and improved customer and employee satisfaction.
 
+[Hiren Doshi](https://www.scrum.org/resources/blog/three-pillars-empiricism-scrum)
