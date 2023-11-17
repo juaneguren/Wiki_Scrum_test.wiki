@@ -1,4 +1,4 @@
-# 3 Pillars of Scrum:
+
 ## Transparency:
 #### This means presenting the facts as is. All people involved—the customer, the CEO, individual contributors—are transparent in their day-to-day dealings with others. They all trust each other, and they have the courage to keep each other abreast of good news as well as bad news. Everyone strives and collectively collaborates for the common organizational objective, and no one has any hidden agenda
 
