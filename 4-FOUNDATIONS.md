@@ -1,3 +1,5 @@
+Los 4 valores ágiles son:
+
 ## 1. Individuos e interacciones sobre procesos y herramientas.
 ## 2. Software funcionando sobre documentación extensiva.
 ## 3. Colaboración con el cliente sobre negociación contractual.
