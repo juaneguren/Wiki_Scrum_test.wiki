@@ -9,5 +9,8 @@ La señal desencadena un deseo. Entonces motiva una respuesta. Y proporciona una
 
 ![image](https://github.com/juaneguren/Wiki_Scrum_test/assets/151076514/b3353607-5955-477d-8c6a-7e22c8b777fe)
 
+![image](https://github.com/juaneguren/Wiki_Scrum_test/assets/151076514/64ed2a4f-5f15-4025-aecf-a59f15c3cf1f)
+
+
 
 [Habitos Atomicos.pdf](https://github.com/juaneguren/Wiki_Scrum_test/files/13467512/Habitos.Atomicos.pdf)
