@@ -8,11 +8,24 @@ la int...conocer....comprensión....pero sin la practica y la aplicación....per
 
 El conocimiento no evita la estupidez
 
-Atrincheramiento cognitivo.....opinion conocimientos
+**Atrincheramiento cognitivo**.....opinion conocimientos
 
 ejemplo huella dactilar/sospechoso/artefacto.....coincidencia huella dactilar anular.....
 
- 
+Con calma /toma el tiempo el punto /diferentes puntos de vista 
+
+Benjamin Frankling....configuración de las camaras en EEUU
+
+**Brujula emocional**
+
+Capacitacion: hay errores ....somos humanos y afectan en la toma de decisión
+
+Ejemplo RayCroc.....negocios posguerra...cafeteria de exito....corazonada...buen negocio
+
+
+
+
+
 
 
 
