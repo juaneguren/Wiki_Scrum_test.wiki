@@ -39,9 +39,13 @@ cOMO EVITAR LOS TONTOS
 Test inteligencia individual y grupal.
 Conflictos de status / ejemplo subida del Everest
 
+Deewater Hizon
 
+Nokia us Apple
 
+La humildad 
 
+Entrepidez: coraje y romper miedo al cambio
 
 
 
