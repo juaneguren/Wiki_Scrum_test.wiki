@@ -29,6 +29,25 @@ Control-----
 
 Detector de estupideces....ejemplo bananas carnivoras...
 
+tener juicio / sensatez 
+Veracidad
+<> FALACIA
+PREGUNTAS ADECUADAS.
+
+cOMO EVITAR LOS TONTOS
+
+Test inteligencia individual y grupal.
+Conflictos de status / ejemplo subida del Everest
+
+
+
+
+
+
+
+
+ 
+
 
 
 
