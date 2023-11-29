@@ -1,7 +1,10 @@
 # Course of Scrum
 
-Priniples
+Principles
+
 Pillards
+
 Foundation
+
 
 
