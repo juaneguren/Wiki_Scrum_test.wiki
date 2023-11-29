@@ -22,6 +22,12 @@ Capacitacion: hay errores ....somos humanos y afectan en la toma de decisión
 
 Ejemplo RayCroc.....negocios posguerra...cafeteria de exito....corazonada...buen negocio
 
+TIC.....Indicador Somàtico
+
+concocimiento (consciencia)  versus intuición (inconsciencia)
+Control-----
+
+Detector de estupideces....ejemplo bananas carnivoras...
 
 
 
