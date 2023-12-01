@@ -30,14 +30,14 @@ Keep your options open
 Focus more on avoiding things that don’t work than trying to find out what does work
 Respect the old — look for habits and rules that have been around for a long time
 
-Cíñete a reglas simples (Simply)
-Construya redundancia y capas (sin un único punto de falla) (Iteration)
-Resista la tentación de suprimir la aleatoriedad (
-Asegúrate de tener tu piel (alma) en el juego.
-Experimentar y retocar : tomar muchos pequeños riesgos 
-Evita riesgos que, de perderse, te aniquilarían por completo
-No se deje consumir por los datos (Pareto)
-Mantenga sus opciones abiertas 
-Concéntrese más en evitar cosas que no funcionan que en tratar de descubrir qué funciona (Pareto)
-Respete lo antiguo: busque hábitos y reglas que hayan existido durante mucho tiempo. 
+* Cíñete a reglas simples (Simply)
+* Construya redundancia y capas (sin un único punto de falla) (Iteration)
+* Resista la tentación de suprimir la aleatoriedad (
+* Asegúrate de tener tu piel (alma) en el juego.
+* Experimentar y retocar : tomar muchos pequeños riesgos 
+* Evita riesgos que, de perderse, te aniquilarían por completo
+* No se deje consumir por los datos (Pareto)
+* Mantenga sus opciones abiertas 
+* Concéntrese más en evitar cosas que no funcionan que en tratar de descubrir qué funciona (Pareto)
+* Respete lo antiguo: busque hábitos y reglas que hayan existido durante mucho tiempo. 
 
