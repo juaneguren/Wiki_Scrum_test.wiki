@@ -1,7 +1,8 @@
 Nassim Nicholas Taleb
 
-Derecho: Fragil
-Izquierdo: Robusto
+**Derecho: Fragil**
+
+**Izquierdo: Robusto**
 
 
 Taleb contrasts antifragility with fragility and robustness.
