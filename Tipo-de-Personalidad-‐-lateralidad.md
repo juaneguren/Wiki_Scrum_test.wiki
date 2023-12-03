@@ -7,6 +7,7 @@ El cerebro está dividido en dos partes, llamadas hemisferio izquierdo y hemisfe
 
 ![image](https://github.com/juaneguren/Wiki_Scrum_test/assets/151076514/eb465150-ea80-4122-9813-2c9d5ae6bace)
 
+https://www.youtube.com/watch?v=2D5S24T_nKQ
 
 Nassim Nicholas Taleb
 
