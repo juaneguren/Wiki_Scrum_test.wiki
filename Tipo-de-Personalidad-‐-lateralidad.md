@@ -1,3 +1,9 @@
+
+El cerebro está dividido en dos partes, llamadas hemisferio izquierdo y hemisferio derecho, que se unen a través de una estructura formada por millones de fibras nerviosas, conocida como cuerpo calloso, que actúa como un puente de comunicación entre los dos hemisferios. Es por medio de esta estructura que la información del hemisferio izquierdo es utilizada por el hemisferio derecho y viceversa.
+
+![image](https://github.com/juaneguren/Wiki_Scrum_test/assets/151076514/ffc19dfb-6c71-4169-9346-a80c4187797a)
+
+
 Nassim Nicholas Taleb
 
 **Derecho: Fragil**
