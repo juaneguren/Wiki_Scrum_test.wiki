@@ -4,15 +4,16 @@ The Righteous Mind
 1. De donde viene la moralidad
 2. El perro intuitivo y su cola racional
 3. Regla de los elefantes
-4. vota por mi
+4. vota por mi (este es el motivo)
 
-
-
-Parte 2
-
+> Parte 2 Hay mas en la moral que el daño y la justicia
+1. Mas alla de la moralidad extraña
+2. papilas gustativas de la mente recta
+3.  los fundamentos morales de la politica
+4. la ventaja conservadora
 
 Parte 3
-
+1. ¿Por que somos grupales?
 
 Parte 4
 
