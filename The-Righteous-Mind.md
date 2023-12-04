@@ -12,8 +12,12 @@ The Righteous Mind
 3.  los fundamentos morales de la politica
 4. la ventaja conservadora
 
-Parte 3
+> Parte 3
 1. ¿Por que somos grupales?
+2. El interruptor de la colmena
+3. La religión es un deporte de equipo
+4. ¿no podemos todos estar en desacuerdo de manera contructiva?
 
-Parte 4
+CONCUSIÓN
+
 
