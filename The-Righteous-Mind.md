@@ -18,6 +18,6 @@ The Righteous Mind
 3. La religión es un deporte de equipo
 4. ¿no podemos todos estar en desacuerdo de manera contructiva?
 
-CONCUSIÓN
+> CONCLUSIÓN
 
 
