@@ -6,5 +6,7 @@
 
 ## **[4 Foundations](https://github.com/juaneguren/Wiki_Scrum_test/wiki/01.-Four-Foundations)**
 
+## **[4 Steps](https://github.com/juaneguren/Wiki_Scrum_test/wiki/04.-Four-steps-or-phases-of-Sprint)**
+
 
 
